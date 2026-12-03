@@ -1,0 +1,9 @@
+# GitHub Pages legal and support pages
+
+Deploy the contents of this directory as the root of the Pages site. It uses plain HTML, CSS and JavaScript, with no build step or backend. Keep the `.nojekyll` marker. For a Pages deployment from a branch, copy these contents to the publishing branch root or its configured `docs/` directory. A custom Pages workflow can upload this directory as its artifact. [GitHub Pages publishing sources](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+Before publication, enter an approved public email address in `site-config.js`. Use `defaultEmail` for all three apps, or set app-specific overrides. Check the actual inbox receives a message. The page displays a configuration status while the field is empty. A configured address is exposed as a `mailto:` link. The page itself does not submit a form.
+
+Review and finalize the policy text with the operator’s privacy contact, retention and deletion practices. Confirm the privacy protections of any providers that receive personal data and document any applicable cross-border transfers. The policies describe on-device data separately from Apple, Google and RevenueCat subscription processing. Check that this matches the production SDK and store privacy declarations before submission.
+
+In the App Factory workspace root, copy `.env.example` to `.env.local` and set `LEGAL_SITE_BASE_URL` to the final HTTPS Pages root. Include any repository subpath. All three Expo projects derive their app-specific `/privacy.html` and `/support.html` addresses. The app-local `.env.local` can supply explicit `PRIVACY_POLICY_URL`, `TERMS_OF_USE_URL` or `SUPPORT_URL` overrides. Leave the Terms override blank on iOS when Apple’s standard license applies. Rebuild against the final links and add each app’s privacy and support URLs to App Store Connect.
